@@ -213,6 +213,7 @@ jobs:
         run: |
           echo "OUTPUT_FILE=lib${{ env.EXTENSION_NAME }}.so" >> $GITHUB_ENV
           echo "LIB_EXT=so" >> $GITHUB_ENV
+          sudo apt-get update -y
           sudo apt-get install -y gcc-aarch64-linux-gnu libc6-dev-arm64-cross musl-tools musl-dev
 
       - name: OS Specific Configuration - macOS
